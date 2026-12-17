@@ -274,7 +274,7 @@
       svgEl("path", { d: `M210 65 C 240 65, 240 ${y + 15}, 268 ${y + 15}`, fill: "none", class: "acc-s", "stroke-width": 1 + wt * 7, opacity: 0.45 + wt * 0.55 }, moe);
       svgEl("path", { d: `M342 ${y + 15} C 365 ${y + 15}, 368 65, 388 65`, fill: "none", class: "mut-s", "stroke-width": 1.5 }, moe);
     });
-    box(0, 50, 62, "series"); box(78, 50, 52, "CNN"); box(146, 50, 64, "router", true);
+    box(0, 50, 62, "series"); box(78, 50, 52, "TCN"); box(146, 50, 64, "router", true);
     weights.forEach((wt, i) => {
       const y = 8 + i * 42;
       box(268, y, 74, `expert ${i + 1}`);
