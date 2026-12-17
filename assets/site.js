@@ -499,7 +499,7 @@
 
   // ---------------------------------------------------------------- quant club tape (facts only)
   (function tape() {
-    const items = [["QFC", "Founded 2026", "up"], ["WAITLIST", "50+ before launch", "up"], ["FIRST", "Undergraduate quant club in Spain", "up"], ["ICAI", "Comillas, Madrid", "up"], ["CURRICULUM", "Built from zero", "up"]];
+    const items = [["Q&amp;AI", "Launched Oct 2026", "up"], ["WAITLIST", "50+ before launch", "up"], ["FIRST", "Undergraduate quant club in Spain", "up"], ["LAUNCH", "70+ in the room", "up"], ["CURRICULUM", "Built from zero", "up"]];
     const html = items.map(([k, v, c]) => `<span><b>${k}</b> <span class="${c}">▲</span> ${v}</span>`).join("");
     $("tape").innerHTML = html + html;
   })();
